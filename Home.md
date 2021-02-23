@@ -1,3 +1,3 @@
-Welcome to the cppy wiki!
+Welcome to the CpMPy wiki!
 
 [Hackathon February 2021, notes](hackathon-feb21)

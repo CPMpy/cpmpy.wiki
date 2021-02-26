@@ -32,14 +32,38 @@ After installing PyPa build, run the following commands
 The results of these commands is similar to PyPA with two files in the dist folders
 
 ---
-# Uploading the distribution archives to PyPI (pip)
-**Make sure to update the version in `setup.py`**. 
+# Releasing & Publishing the distribution to PyPI (pip)
+**_Very Important:_ Make sure to update the version field in `setup.py` before releasing a new distribution**. 
 
-## Locally
-
+## Only first time (Already done: Ask Ahmed or Tias for the credentials)
+--- 
 The first thing you’ll need to do is register an account on [Test-PyPI](https://test.pypi.org/account/register/) or [PyPI](https://pypi.org/account/register/). Then create a PyPI API token so you will be able to securely upload the project (this should happen only one time, the first time we upload to PyPI). Don’t close the page until you have copied and saved the token — you won’t see that token again.
 
-Note To avoid having to copy and paste the token every time you upload, you can create a $HOME/.pypirc file:
+# Release
+For releaseing there are two approaches, automatic using CLI and manual
+
+## Automatic
+---
+You need to have the [github-cli](https://cli.github.com/) installed in your computer. 
+- First create a file e.g changelog.md and add the release detials in there (i.e. main points of what has been changed from last release)
+- Then simply run the following command to create and push a new release (e.g. example is version 0.5.5):  
+  `gh release create v0.5.5 -F changelog.md`
+## Manual (using the github interface)
+---
+Please follow the steps in this [procedure](https://docs.github.com/en/github/administering-a-repository/managing-releases-in-a-repository#creating-a-release) to create a new release using the github web-interface.
+
+# Publishing to PyPI (pip)
+For publishing, the best practice is to release first so that the pipeline of publishing the package can automatically push the new distribution to PyPi.
+
+---
+
+## Automatically 
+- First make a release of the last commit from the master branch.
+- Publish that release, on publishing the release a workflow will execute to publish the code as well.
+
+## Manually
+---
+Note To avoid having to copy and paste the token every time you upload, you can create a $HOME/.pypirc file and add the recieved credentials there:
 ```
 [distutils]
 	index-servers =
@@ -55,12 +79,11 @@ Note To avoid having to copy and paste the token every time you upload, you can 
   password = <the token value, including the `pypi-` prefix>
 ```
 
-Then to upload the package, use the following commands:
+To upload the package, use the following commands:
 - For Test-PyPI use `twine upload --repository testpypi dist/*`
 - For normal PyPI use `twine upload --repository pypi dist/*` or just `twine upload dist/*`
-## Automatically 
-- First make a release of the last commit from the master branch.
-- Publish that release, on publishing the release a workflow will execute to publish the code as well.
+
+**After uploading the PyPi package, you need still need to release to github, please follow the release documentations**
 
 ---
 # References

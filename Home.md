@@ -4,4 +4,4 @@ Welcome to the CpMPy wiki!
 
 [Deployment of the documentation](Developers-guide)
 
-[Packaging](Packaging-Releasing-Publishing)
+[Packaging-Releasing-Publishing](Packaging-Releasing-Publishing)

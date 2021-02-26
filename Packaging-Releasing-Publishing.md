@@ -33,7 +33,7 @@ The results of these commands is similar to PyPA with two files in the dist fold
 
 ---
 # Releasing & Publishing the distribution to PyPI (pip)
-**_Very Important:_ Make sure to update the version field in `setup.py` before releasing a new distribution**. 
+**_Very Important:_ Make sure to update the __version__ field in `cpmpy/__init__.py` before releasing a new distribution**. 
 
 ## Only first time (Already done: Ask Ahmed or Tias for the credentials)
 --- 

@@ -5,3 +5,5 @@ Welcome to the CpMPy wiki!
 [Deployment of the documentation](Developers-guide)
 
 [Packaging-Releasing-Publishing](Packaging-Releasing-Publishing)
+
+[Pipeline-Settings](Pipeline-Settings)

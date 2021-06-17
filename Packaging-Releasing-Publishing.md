@@ -8,6 +8,8 @@ You can either use `PyPA build` or `setuptools`
 - For both, install twine: `python3 -m pip install --upgrade twine`
 
 # Building
+**_Very Important:_ Make sure to update the __version__ field in `cpmpy/__init__.py` before building and releasing a new distribution. Also remember to push this commit before releasing**. 
+
 As said, there are two ways to build, based on the existing packages at build time:
 ## PyPA build
 ---
@@ -33,7 +35,6 @@ The results of these commands is similar to PyPA with two files in the dist fold
 
 ---
 # Releasing & Publishing the distribution to PyPI (pip)
-**_Very Important:_ Make sure to update the __version__ field in `cpmpy/__init__.py` before releasing a new distribution**. 
 
 ## Only first time (Already done: Ask Ahmed or Tias for the credentials)
 --- 

@@ -1,3 +1,11 @@
+# If you have done this before (if not, read lower first)
+
+- python3 -m pytest tests
+- edit changelog.md and cpmpy/__init__.py
+- commit and push
+- python3 -m build
+- gh release create vX.Y.Z -F changelog.md
+
 Documentation related to packaging and pushing new versions to PYPI (pip). 
 You will find information on how to make and configure `setup.py` in the references.
 

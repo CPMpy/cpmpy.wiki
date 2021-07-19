@@ -3,8 +3,7 @@
 - `python3 -m pytest tests`
 - edit changelog.md and cpmpy/__init__.py
 - `git commit -am "release X.Y.Z"
-- `git tag vX.Y.Z`
-- `git push vX.Y.Z`
+- `git push`
 - optional: `python3 -m build`
 - `gh release create vX.Y.Z -F changelog.md`
 

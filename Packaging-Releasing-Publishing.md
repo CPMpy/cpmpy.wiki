@@ -43,6 +43,15 @@ After installing PyPa build, run the following commands
 The results of these commands is similar to PyPA with two files in the dist folders
 
 ---
+## Documentation generation with sphinx
+---
+If you are doing documentation updates, you might want to check them first on your computer.
+
+-  Make sure you have 'sphinx' and 'python3-sphinx-automodapi' installed on your system, as well as the python package `m2r2`
+-  go into the 'doc/' directory
+-  run 'make html', and it will generate html in '_build/html'
+
+---
 # Releasing & Publishing the distribution to PyPI (pip)
 
 ## Only first time (Already done: Ask Ahmed or Tias for the credentials)

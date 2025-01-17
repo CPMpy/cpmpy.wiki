@@ -1,3 +1,17 @@
+# How to do a release (update 2025)
+- update the __version__ field in `cpmpy/__init__.py`
+- Update the release number in `docs/conf.py`
+- If it's a new year: Update the copyright field in `docs/conf.py`
+- Go to: https://github.com/CPMpy/cpmpy/releases
+-> Draft a new release
+- Add a new tag vx.y.z
+- You can now generate the release notes (all commits since last push)
+- Clean this up and try to be informative. (or ask an ai)
+- Save draft or release (only after committing the first 3 changes on main)
+- pypi will then automatically build a new version.
+
+
+
 # If you have done this before (if not, read lower first)
 
 - `python3 -m pytest tests`

@@ -1,6 +1,6 @@
 # If you have done this before (if not, read lower first)
 
-- `python3 -m pytest tests` -- preferably on a pinac where you install all solvers in a fresh environment first
+- `python3 -m pytest tests` -- preferably on a pinac where you install as many solvers as possible in a fresh environment first
 - preferably: do a fuzz run (https://github.com/CPMpy/fuzz-test), on re-generated test cases (`model_generator.py`)
 - edit changelog.md and cpmpy/__init__.py
 - `git commit -am "release X.Y.Z"

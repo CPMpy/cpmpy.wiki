@@ -2,11 +2,17 @@
 
 - `python3 -m pytest tests` -- preferably on a pinac where you install as many solvers as possible in a fresh environment first
 - preferably: do a fuzz run (https://github.com/CPMpy/fuzz-test), on re-generated test cases (`model_generator.py`)
-- edit changelog.md and cpmpy/__init__.py
+- edit `changelog.md` (summarize all changes) and `cpmpy/__init__.py` (update version number, can otherwise mess up release to Pip) (wait for next step to commit)
 - `git commit -am "release X.Y.Z"
 - `git push`
-- optional: `python3 -m build`
+- optional: `python3 -m build` (test if nothing will fail during build process, see below installation requirements for building) 
 - `gh release create vX.Y.Z -F changelog.md`
+
+After publishing the release, a GitHub workflow will automatically publish the new version to Pip.
+
+Next, the documentation on "readthedocs" should be updated. Ask Tias for login credentials, go to the "stable" build and select "Rebuild version".
+
+---
 
 Documentation related to packaging and pushing new versions to PYPI (pip). 
 You will find information on how to make and configure `setup.py` in the references.

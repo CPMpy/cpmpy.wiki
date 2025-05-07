@@ -8,6 +8,8 @@
 - optional: `python3 -m build` (test if nothing will fail during build process, see below installation requirements for building) 
 - `gh release create vX.Y.Z -F changelog.md`
 
+Afterwards you might have to edit the release notes in the GitHub web UI. Apparently the GitHub cli can't distinguish version numbers in the `changelog.md`, and will thus include the entire file as the notes for the new release (instead of just the latest subsection).
+
 After publishing the release, a GitHub workflow will automatically publish the new version to Pip.
 
 Next, the documentation on "readthedocs" should be updated. Ask Tias for login credentials, go to the "stable" build and select "Rebuild version".

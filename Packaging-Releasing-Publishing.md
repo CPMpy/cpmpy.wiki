@@ -12,7 +12,7 @@ Afterwards you might have to edit the release notes in the GitHub web UI. Appare
 
 After publishing the release, a GitHub workflow will automatically publish the new version to Pip.
 
-Next, the documentation on "readthedocs" should be updated. Ask Tias for login credentials, go to the "stable" build and select "Rebuild version".
+Next, the documentation on "readthedocs" should be updated. Ask Tias for login credentials, go to the "stable" build and select "Rebuild version". Do the same for the "latest" build.
 
 ---
 

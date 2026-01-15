@@ -2,7 +2,7 @@
 
 - `python3 -m pytest tests` -- preferably on a pinac where you install as many solvers as possible in a fresh environment first
 - preferably: do a fuzz run (https://github.com/CPMpy/fuzz-test), on re-generated test cases (`model_generator.py`)
-- edit `changelog.md` (summarize all changes) and `cpmpy/__init__.py` (update version number, can otherwise mess up release to Pip) (wait for next step to commit)
+- edit `changelog.md` (summarize all changes) and `cpmpy/__init__.py` (update version number, can otherwise mess up release to Pip) (**wait for next step to commit**)
 - `git commit -am "release X.Y.Z"
 - `git push`
 - optional: `python3 -m build` (test if nothing will fail during build process, see below installation requirements for building) 

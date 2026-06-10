@@ -14,6 +14,44 @@ After publishing the release, a GitHub workflow will automatically publish the n
 
 Next, the documentation on "readthedocs" should be updated. Ask Tias for login credentials, go to the "stable" build and select "Rebuild version". Do the same for the "latest" build.
 
+
+# Hotfix release
+
+Follow these instructions if you want to make an out-of-master hotfix release. There are small differences which are easy to mess up, causing you to accidentally release the wrong target.
+
+1) Create a branch starting from the last release (from the previous release tag).
+2) Make hotfix changes, most likely cherry picking from master.
+3) Run tests and fuzzing just like a regular release.
+4) Edit `changelog.md` and `cpmpy/__init__.py` (just like a regular release)
+5) `git commit -am "release X.Y.Z"
+6) `git push`
+7) Prepare the out-of-master release tag
+    Make sure that you're in the branch to release
+    - `git tag v_._._`
+    - `git push origin v_._._`
+8) `gh release create v_._._ -F changelog.md --verify-tag`
+
+The `--verify-tag` is a safety check to see if you're releasing the correct target.
+
+If by any chance you accidentally followed the regular release instructions when making a hotfix and have now accidentally released master, do the following:
+
+> Note: this recovery only works if the release has not been pushed to pypi. Normally accidentally releasing master will fail the GitHub action due to duplicate CPMpy versions (since master will still have the old version in its `__init__.py`. Do check that this is the case before continuing.
+
+1) Delete the GitHub release
+
+    `gh release delete v_._._ --yes`
+
+2) Delete the wrong remote tag
+
+    `git push origin :refs/tags/v_._._`
+
+3) Delete local tag if present
+
+    `git tag -d v_._._`
+
+Now try again.
+
+
 ---
 
 Documentation related to packaging and pushing new versions to PYPI (pip). 
